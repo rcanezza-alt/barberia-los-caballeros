@@ -1,0 +1,23 @@
+.admin-main { padding: 2rem 0 4rem; }
+.admin-main h1 { margin-bottom: 1.25rem; }
+.admin-controls { display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: end; margin-bottom: 1.5rem; }
+.field-inline { display: grid; gap: 0.4rem; min-width: 220px; }
+.date-nav { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+.date-nav strong { min-width: 220px; text-align: center; font-family: var(--font-display); font-size: 1.1rem; }
+.kpis { display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin-bottom: 1.5rem; }
+.kpis li { background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.25rem; display: grid; }
+.kpis span { font-size: 0.6875rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--subtle); font-weight: 600; }
+.kpis strong { font: 600 1.7rem var(--font-display); color: var(--gold-soft); }
+.agenda { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); align-items: start; }
+.agenda-head { display: flex; gap: 0.8rem; align-items: center; margin-bottom: 1rem; }
+.agenda-head img { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; }
+.agenda-head h2 { font-size: 1.1rem; }
+.appts { display: grid; gap: 0.5rem; }
+.appt { display: grid; grid-template-columns: 56px 1fr auto; gap: 0.75rem; align-items: center; padding: 0.7rem 0.8rem; background: var(--surface-1); border: 1px solid var(--line); border-left: 3px solid var(--gold-deep); border-radius: var(--radius); }
+.appt.is-new { border-left-color: var(--success); background: rgba(143, 209, 158, 0.06); }
+.appt-time { font: 600 1rem var(--font-display); display: grid; line-height: 1.2; }
+.appt-time small { font: 400 0.75rem var(--font-body); color: var(--subtle); }
+.appt-body { display: grid; min-width: 0; }
+.appt-side { display: grid; justify-items: end; gap: 0.2rem; }
+.empty { text-align: center; color: var(--muted); }
+.admin-foot { margin-top: 1.5rem; }

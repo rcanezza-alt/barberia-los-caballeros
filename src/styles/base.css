@@ -67,7 +67,7 @@ h1:focus { outline: none; }
 .field { display: grid; gap: 0.4rem; }
 .field label, .otp-label, .field-inline { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 input, select { font: inherit; color: var(--text); background: var(--surface-1); border: 1px solid var(--line); border-radius: var(--radius); padding: 0.8rem 0.9rem; min-height: 48px; width: 100%; }
-input::placeholder { color: #7c7c86; }
+input::placeholder { color: var(--subtle); }
 input:focus-visible, select:focus-visible { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.3); }
 input[aria-invalid="true"] { border-color: var(--danger); }
 .field-error { color: var(--danger); font-size: 0.875rem; min-height: 1.3em; }

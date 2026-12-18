@@ -61,7 +61,7 @@ function seededAppointments(barberId, dateKey) {
   if (hours) {
     const rnd = mulberry(hash(k));
     const daysAhead = Math.round((fromKey(dateKey) - fromKey(todayKey())) / 86400000);
-    const busyness = Math.max(0.25, 0.62 - daysAhead * 0.02);
+    const busyness = Math.max(0.12, 0.34 - daysAhead * 0.012);
     const open = toMin(hours[0]);
     const close = toMin(hours[1]);
     const step = booking.slotStepMin;

@@ -1,4 +1,4 @@
-import { Routes, Route, useLocation } from 'react-router-dom';
+import { Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { useEffect } from 'react';
 import { ToastProvider } from './components/Toast';
 import DemoBanner from './components/DemoBanner';
@@ -24,7 +24,7 @@ export default function App() {
         <Route path="/" element={<Landing />} />
         <Route path="/turnos" element={<Booking />} />
         <Route path="/admin" element={<Admin />} />
-        <Route path="*" element={<Landing />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </ToastProvider>
   );
